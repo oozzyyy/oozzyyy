@@ -39,4 +39,12 @@
 
 <p align="center"><strong><a href="portfolio/README.md">Portfolio / Избранные проекты</a></strong> · <a href="portfolio/egg-escape.md">Egg Escape</a> · <a href="portfolio/bridge-editor.md">Bridge Editor</a></p>
 
+<h3 align="center"><img src="assets/icons/0l.svg" width="10%" alt="" align="absmiddle">&nbsp;Направления разработки&nbsp;<img src="assets/icons/0r.svg" width="10%" alt="" align="absmiddle"></h3>
+
+<p align="center"><strong>Apps &amp; Web</strong> · Swift / iOS · Safari extensions · Three.js · Roblox Studio<br>
+<strong>Automation</strong> · API &amp; webhooks · GitHub / GitLab CI · data workflows<br>
+<strong>AI engineering</strong> · LLM integrations · knowledge-based assistants · agent workflows</p>
+
+<p align="center"><a href="portfolio/ml-extension.md">ML Extension</a> · <a href="portfolio/lab-harness.md">Lab Harness</a> · <a href="portfolio/codex-mobile-workspace.md">Codex Mobile Workspace</a></p>
+
 <p align="center"><img src="assets/icons/king.svg" width="100%" alt=""></p>
