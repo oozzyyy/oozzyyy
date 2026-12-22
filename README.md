@@ -37,4 +37,6 @@
   <kbd><img src="assets/icons/docker.svg" width="23" height="23" alt="" align="absmiddle">&nbsp;Docker</kbd>
 </p>
 
+<p align="center"><strong><a href="portfolio/README.md">Portfolio / Избранные проекты</a></strong> · <a href="portfolio/egg-escape.md">Egg Escape</a> · <a href="portfolio/bridge-editor.md">Bridge Editor</a></p>
+
 <p align="center"><img src="assets/icons/king.svg" width="100%" alt=""></p>
